@@ -87,3 +87,9 @@
         font-size: 12px;
     }
 }
+
+@media (max-width: 410px) {
+    .testimonials{
+        padding: 0 25px;
+    }
+}
